@@ -12,6 +12,7 @@ JavaScript/
 │   │   ├── Operators/     # Arithmetic, Assignment, Logical, Ternary
 │   │   ├── Statements.ts/ # If-else, Switch statements
 │   │   ├── _Arrays/       # Array operations
+│   │   ├── _Async_Await/  # Async/Await
 │   │   ├── _Loops/        # For loops, While loops
 │   │   ├── _objects/      # Object concepts
 │   │   └── _promise/      # Promises
@@ -61,6 +62,7 @@ npx ts-node tests/_Loops/_for_loops.ts
 - **Objects** — Object creation and manipulation
 - **Callbacks** — Callback functions and patterns
 - **Promises** — Asynchronous programming with Promises
+- **Async/Await** — Asynchronous functions with async/await
 
 ### JS Programs
 - String reversal
