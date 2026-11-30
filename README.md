@@ -13,7 +13,8 @@ JavaScript/
 │   │   ├── Statements.ts/ # If-else, Switch statements
 │   │   ├── _Arrays/       # Array operations
 │   │   ├── _Loops/        # For loops, While loops
-│   │   └── _objects/      # Object concepts
+│   │   ├── _objects/      # Object concepts
+│   │   └── _promise/      # Promises
 │   └── README.md
 │
 ├── JS programs/           # Practice programs
@@ -59,6 +60,7 @@ npx ts-node tests/_Loops/_for_loops.ts
 - **Arrays** — Array operations and methods
 - **Objects** — Object creation and manipulation
 - **Callbacks** — Callback functions and patterns
+- **Promises** — Asynchronous programming with Promises
 
 ### JS Programs
 - String reversal
