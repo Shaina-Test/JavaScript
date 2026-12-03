@@ -11,6 +11,7 @@ JavaScript/
 │   │   ├── Callback/      # Callback functions
 │   │   ├── Operators/     # Arithmetic, Assignment, Logical, Ternary
 │   │   ├── Statements.ts/ # If-else, Switch statements
+│   │   ├── Typescript/    # Classes, Constructors, Static objects
 │   │   ├── _Arrays/       # Array operations
 │   │   ├── _Async_Await/  # Async/Await
 │   │   ├── _Loops/        # For loops, While loops
@@ -20,12 +21,15 @@ JavaScript/
 │
 ├── JS programs/           # Practice programs
 │   └── Programs/
-│       ├── -1.js                    # Greeting program (user input)
-│       ├── Anagrams.js              # Anagram checker
-│       ├── Palindrom.js             # Palindrome checker
-│       ├── Reverse_a_string.js      # String reversal
-│       ├── _Api-response-switch.js  # API response handling with switch
-│       └── Greet.java               # Greeting program (Java)
+│       ├── -1.js                         # Greeting program (user input)
+│       ├── Anagrams.js                   # Anagram checker
+│       ├── Calculator_class-obj.js       # Calculator using class & object
+│       ├── Env_config_siwtch.js          # Environment config with switch
+│       ├── Palindrom.js                  # Palindrome checker
+│       ├── Reverse_a_string.js           # String reversal
+│       ├── _Api-response-switch.js       # API response handling with switch
+│       ├── students_static_method_obj.js # Static & instance methods/properties
+│       └── Greet.java                    # Greeting program (Java)
 │
 └── README.md
 ```
@@ -63,6 +67,7 @@ npx ts-node tests/_Loops/_for_loops.ts
 - **Callbacks** — Callback functions and patterns
 - **Promises** — Asynchronous programming with Promises
 - **Async/Await** — Asynchronous functions with async/await
+- **TypeScript OOP** — Classes, Constructors, Static properties & methods
 
 ### JS Programs
 - String reversal
@@ -70,3 +75,6 @@ npx ts-node tests/_Loops/_for_loops.ts
 - Anagram checking
 - User input / greeting
 - API response handling with switch-case
+- Environment configuration with switch-case
+- Calculator using class & object
+- Static and non-static class methods & properties
